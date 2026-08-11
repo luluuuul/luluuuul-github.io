@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rainbow Street</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC",
+                 sans-serif;
+    background-color: #faf8f5;
+    color: #3a3a3a;
+    line-height: 1.9;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 88px 28px 72px;
+  }
+
+  /* 顶部装饰 */
+  .top-ornament {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+  .top-ornament .line {
+    width: 56px;
+    height: 1px;
+    background-color: #d8cdbf;
+    display: inline-block;
+  }
+  .top-ornament .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: #b9a88f;
+    margin: 0 12px;
+  }
+
+  /* 标题 */
+  .article-title {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #2b2b2b;
+    margin-bottom: 14px;
+    font-family: Georgia, "Times New Roman", "Songti SC", serif;
+  }
+
+  .article-meta {
+    text-align: center;
+    font-size: 14px;
+    color: #a49a8d;
+    letter-spacing: 1px;
+    margin-bottom: 56px;
+  }
+
+  /* 正文 */
+  .content p {
+    font-size: 16px;
+    margin-bottom: 32px;
+    text-align: justify;
+    color: #3a3a3a;
+  }
+
+  .content p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* 结尾分隔线 */
+  .divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 64px auto 40px;
+  }
+  .divider .line {
+    width: 90px;
+    height: 1px;
+    background-color: #d8cdbf;
+  }
+  .divider .center {
+    color: #b9a88f;
+    font-size: 13px;
+    padding: 0 14px;
+    letter-spacing: 1px;
+  }
+
+  /* 底部信息 */
+  .footer {
+    text-align: center;
+    font-size: 13px;
+    color: #a49a8d;
+    letter-spacing: 0.5px;
+    line-height: 1.8;
+  }
+
+  /* 响应式 */
+  @media (max-width: 600px) {
+    .page {
+      padding: 56px 20px 48px;
+    }
+    .article-title {
+      font-size: 30px;
+    }
+    .article-meta {
+      margin-bottom: 40px;
+    }
+    .content p {
+      font-size: 16px;
+      margin-bottom: 28px;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <!-- 顶部装饰 -->
+    <div class="top-ornament">
+      <span class="line"></span>
+      <span class="dot"></span>
+      <span class="line"></span>
+    </div>
+
+    <h1 class="article-title">Rainbow Street</h1>
+
+    <div class="content">
+      <p>
+        转眼已经八月十日，这个夏天居然就要过去了。那天tc突然在群里聊起前几年我和fyx送他的生日礼物，我竟然毫无印象！不知道从什么时候开始，我总有一种记忆被定期清除的感觉，初中，高中的大部分时光都只剩一个三年的壳子，其中的细节，都仿佛从未出现一般消失了。游离于时间之外的迷惑和对遗忘本身的遗憾交织，再加上对暑假匆匆流逝的悲伤，我猛然意识到，该写点东西来对抗遗忘了。这篇文章没有什么章法可言，也没太多值得细细品味的哲理意味。但它给我的感觉，就像有一天晚上在沙发上躺着吃冰棍一样——我笃定未来的好多日子，我都要靠着细细反刍这平淡、这无所事事，来面对前路的未知。
+      </p>
+      <p>
+        暑假的大部分时间，我都骑着小电驴在几点一线中重复。但每次在绿荫遮蔽的非机动车道上飞驰而过的时候，我都感到无比的幸福。晴天的蝉鸣，雨天的香樟，每经过一个路口，目光都停留在蓝色的路牌上：岷江路，江安路，学府路，柏条河路，重庆路，莲花堰路，桂花路，东虹路，还有最熟悉的善政路。骑行在彩虹大道时，我总想起高中教材上曾出现过一个叫"rainbow street"的地名，尽管只是一个杜撰的巧合，我也记得当时自己兴奋地跟同桌说，灌中就在都江堰的彩虹大道上，想到我的朋友们此刻也坐在教室里，你也会想到我、想念我吗？
+      </p>
+      <p>
+        故乡就是一个你越离开它，越想了解它的地方。就像那句话说的那样："故乡是一个离开后才会出现的地方。"淡淡地深入你的脉络，我好幸福。
+      </p>
+      <p>
+        紫薇花开的季节，我却想到冬天碧绿的江水，开学季的芙蓉，银杏满地和金桂飘香，想到未来不知要错过多少家乡的春天和秋天，突然对"伤春悲秋"这个略带矫情的词语感同身受，无数眼泪的源头，不过是错过和分离，平凡又相伴一生。
+      </p>
+    </div>
+
+    <!-- 结尾分隔线 -->
+    <div class="divider">
+      <span class="line"></span>
+      <span class="center">✦</span>
+      <span class="line"></span>
+    </div>
+
+    <!-- 底部信息 -->
+    <div class="footer">
+      <p>📝 生成于 2026年8月11日</p>
+    </div>
+  </div>
+</body>
+</html>
